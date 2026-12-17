@@ -11,7 +11,7 @@
   <sub>¹Johns Hopkins University &nbsp;&nbsp; ²University of Pennsylvania &nbsp;&nbsp;&middot;&nbsp;&nbsp; \*Equal contribution &nbsp;&nbsp;†Corresponding author</sub>
 </div>
 
-Official code release for **TRACE: Ergodic Trajectory Optimization for Active Scene Reconstruction**.
+Official code release for **Ergodic Trajectory Optimization for Active Scene Reconstruction**.
 
 ## 📖 Overview
 
